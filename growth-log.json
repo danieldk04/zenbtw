@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-11-28",
+    "actionsCount": 6,
+    "actions": [
+      "✅ Meta verbeterd: /blog/dac7-belastingdienst-rapportage",
+      "✅ Meta verbeterd: /blog/kor-opzeggen-hoe",
+      "📊 1 pagina's met hoge bounce rate gedetecteerd",
+      "🔧 Bounce fix /blog/btw-tarief-eu-landen-2026: CTA boven fold toegevoegd",
+      "🔍 Competitor gap fix /blog/oss-registratie-belastingdienst: h2 sections toegevoegd",
+      "🔍 Competitor gap fix /blog/vinted-belasting-2026: h2 sections toegevoegd"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 3,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 2,
+    "bounceFixes": 1,
+    "competitorFixes": 2,
+    "highBouncePages": 1,
+    "siteStats": {
+      "totalSessions": 279,
+      "totalViews": 323,
+      "bounceRate": 0.5878136200716846,
+      "avgDuration": 112
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-11-27",
     "actionsCount": 3,
     "actions": [
@@ -2730,37 +2762,6 @@
       "totalViews": 197,
       "bounceRate": 0.5222222222222223,
       "avgDuration": 161
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-08-30",
-    "actionsCount": 5,
-    "actions": [
-      "✅ Meta verbeterd: /blog/btw-tarief-eu-landen-2026",
-      "✅ Meta verbeterd: /blog/oss-registratie-belastingdienst",
-      "📊 2 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-tarief-eu-landen-2026: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 0,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 2,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 2,
-    "siteStats": {
-      "totalSessions": 175,
-      "totalViews": 193,
-      "bounceRate": 0.5085714285714286,
-      "avgDuration": 164
     },
     "trendsImproved": 0,
     "trendsDeclining": 0

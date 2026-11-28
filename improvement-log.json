@@ -10,14 +10,14 @@
     "count": 12
   },
   "dac7-belastingdienst-rapportage": {
-    "lastImproved": "2026-11-14",
+    "lastImproved": "2026-11-28",
     "type": "meta",
-    "count": 6
+    "count": 7
   },
   "competitor:oss-registratie-belastingdienst": {
-    "lastImproved": "2026-06-21",
+    "lastImproved": "2026-11-28",
     "type": "competitor-gap",
-    "count": 1
+    "count": 2
   },
   "shopify-dropshipping-btw": {
     "lastImproved": "2026-07-06",
@@ -120,9 +120,9 @@
     "count": 3
   },
   "kor-opzeggen-hoe": {
-    "lastImproved": "2026-11-14",
+    "lastImproved": "2026-11-28",
     "type": "meta",
-    "count": 11
+    "count": 12
   },
   "vinted-ondernemer-btw-registratie": {
     "lastImproved": "2026-11-17",
@@ -277,6 +277,11 @@
   "inkomstenbelasting-marketplace-verkoper": {
     "lastImproved": "2026-11-16",
     "type": "meta",
+    "count": 1
+  },
+  "competitor:vinted-belasting-2026": {
+    "lastImproved": "2026-11-28",
+    "type": "competitor-gap",
     "count": 1
   }
 }
