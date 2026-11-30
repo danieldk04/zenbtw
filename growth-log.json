@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-11-30",
+    "actionsCount": 5,
+    "actions": [
+      "✅ Meta verbeterd: /blog/hoe-werkt-margeregeling-praktisch-voorbeeld",
+      "✅ Meta verbeterd: /blog/amazon-verkoper-btw-nederland",
+      "✅ Meta verbeterd: /blog/inkomstenbelasting-marketplace-verkoper",
+      "📊 1 pagina's met hoge bounce rate gedetecteerd",
+      "🔧 Bounce fix /blog/btw-tarief-eu-landen-2026: CTA boven fold toegevoegd"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 3,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 3,
+    "bounceFixes": 1,
+    "competitorFixes": 0,
+    "highBouncePages": 1,
+    "siteStats": {
+      "totalSessions": 291,
+      "totalViews": 333,
+      "bounceRate": 0.6254295532646048,
+      "avgDuration": 101
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-11-29",
     "actionsCount": 3,
     "actions": [
@@ -2732,35 +2763,6 @@
       "totalViews": 191,
       "bounceRate": 0.5465116279069767,
       "avgDuration": 157
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-01",
-    "actionsCount": 3,
-    "actions": [
-      "📊 2 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-tarief-eu-landen-2026: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 0,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 0,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 2,
-    "siteStats": {
-      "totalSessions": 183,
-      "totalViews": 199,
-      "bounceRate": 0.5409836065573771,
-      "avgDuration": 149
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
