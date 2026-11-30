@@ -1,6 +1,91 @@
 {
   "runs": [
     {
+      "timestamp": "2026-11-30T19:53:58.912875",
+      "status": "success",
+      "queries_found": 14,
+      "top_queries": [
+        {
+          "query": "btw aangifte q3",
+          "score": 134100,
+          "type": "rising"
+        },
+        {
+          "query": "kor regeling stopzetten",
+          "score": 18600,
+          "type": "rising"
+        },
+        {
+          "query": "btw aangifte 3e kwartaal",
+          "score": 650,
+          "type": "rising"
+        },
+        {
+          "query": "btw aangifte doen",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "kleine ondernemersregeling btw",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "verkopen via vinted",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "kor regeling aanvragen",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "belastingdienst",
+          "score": 97,
+          "type": "top"
+        },
+        {
+          "query": "btw aangifte belastingdienst",
+          "score": 97,
+          "type": "top"
+        },
+        {
+          "query": "belasting btw aangifte ondernemers",
+          "score": 70,
+          "type": "rising"
+        }
+      ],
+      "skipped_queries": [
+        "btw aangifte q3",
+        "kor regeling stopzetten",
+        "btw aangifte 3e kwartaal",
+        "btw aangifte doen",
+        "kor regeling aanvragen"
+      ],
+      "blog": {
+        "date": "2026-11-30",
+        "query": "kleine ondernemersregeling btw",
+        "trending_score": 100,
+        "trending_type": "top",
+        "seed_keyword": "kleine ondernemersregeling",
+        "title": "Kleine Ondernemersregeling BTW: Zo Werkt de KOR in 2025",
+        "slug": "kleine-ondernemersregeling-btw",
+        "meta_description": "Alles over de Kleine Ondernemersregeling (KOR) en BTW in 2025. Wie komt in aanmerking, wat is de grens van €20.000 en wanneer loont het?",
+        "url": "https://zenbtw.nl/blog/kleine-ondernemersregeling-btw",
+        "seo": {
+          "score": 100,
+          "title_length": 55,
+          "meta_length": 136,
+          "word_count": 896,
+          "keyword_in_title": true,
+          "keyword_in_meta": true,
+          "h2_count": 7,
+          "notes": []
+        }
+      }
+    },
+    {
       "timestamp": "2026-11-16T16:41:24.962861",
       "status": "success",
       "queries_found": 15,
@@ -1006,15 +1091,30 @@
       "status": "no_queries",
       "queries_found": 0,
       "blog": null
-    },
-    {
-      "timestamp": "2026-07-20T09:55:04.616482",
-      "status": "no_queries",
-      "queries_found": 0,
-      "blog": null
     }
   ],
   "blogs": [
+    {
+      "date": "2026-11-30",
+      "query": "kleine ondernemersregeling btw",
+      "trending_score": 100,
+      "trending_type": "top",
+      "seed_keyword": "kleine ondernemersregeling",
+      "title": "Kleine Ondernemersregeling BTW: Zo Werkt de KOR in 2025",
+      "slug": "kleine-ondernemersregeling-btw",
+      "meta_description": "Alles over de Kleine Ondernemersregeling (KOR) en BTW in 2025. Wie komt in aanmerking, wat is de grens van €20.000 en wanneer loont het?",
+      "url": "https://zenbtw.nl/blog/kleine-ondernemersregeling-btw",
+      "seo": {
+        "score": 100,
+        "title_length": 55,
+        "meta_length": 136,
+        "word_count": 896,
+        "keyword_in_title": true,
+        "keyword_in_meta": true,
+        "h2_count": 7,
+        "notes": []
+      }
+    },
     {
       "date": "2026-11-16",
       "query": "kleine ondernemersregeling aanvragen",
