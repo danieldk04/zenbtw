@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-04",
+    "actionsCount": 3,
+    "actions": [
+      "✅ Meta verbeterd: /blog/ioss-aangifte",
+      "✅ Meta verbeterd: /blog/oss-btw-aangifte-invullen-voorbeeld",
+      "✅ Meta verbeterd: /blog/oss-registratie-btw-buitenland"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 5,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 3,
+    "bounceFixes": 0,
+    "competitorFixes": 0,
+    "highBouncePages": 0,
+    "siteStats": {
+      "totalSessions": 288,
+      "totalViews": 323,
+      "bounceRate": 0.65625,
+      "avgDuration": 87
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-03",
     "actionsCount": 5,
     "actions": [
@@ -2731,36 +2760,6 @@
       "totalViews": 196,
       "bounceRate": 0.5116279069767442,
       "avgDuration": 161
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-04",
-    "actionsCount": 4,
-    "actions": [
-      "✅ Meta verbeterd: /blog/vinted-belasting-2026-hoeveel-mag-je",
-      "📊 2 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-tarief-eu-landen-2026: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 0,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 1,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 2,
-    "siteStats": {
-      "totalSessions": 174,
-      "totalViews": 197,
-      "bounceRate": 0.5114942528735632,
-      "avgDuration": 155
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
