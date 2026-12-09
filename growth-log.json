@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-12-09",
+    "actionsCount": 5,
+    "actions": [
+      "✅ Meta verbeterd: /blog/kor-aanmelden-belastingdienst-2026-hoe",
+      "✅ Meta verbeterd: /blog/btw-aangifte-q3-2026-deadline",
+      "📊 3 pagina's met hoge bounce rate gedetecteerd",
+      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd",
+      "🔧 Bounce fix /blog/hoeveel-btw-vinted-verkoper: CTA boven fold toegevoegd"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 5,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 2,
+    "bounceFixes": 2,
+    "competitorFixes": 0,
+    "highBouncePages": 3,
+    "siteStats": {
+      "totalSessions": 291,
+      "totalViews": 317,
+      "bounceRate": 0.6701030927835051,
+      "avgDuration": 76
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-08",
     "actionsCount": 2,
     "actions": [
@@ -2720,36 +2751,6 @@
       "totalViews": 234,
       "bounceRate": 0.5025380710659898,
       "avgDuration": 145
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-09",
-    "actionsCount": 4,
-    "actions": [
-      "✅ Meta verbeterd: /blog/dropshipping-btw-verplichting-2026-nederland",
-      "📊 3 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/btw-tarief-eu-landen-2026: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 0,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 1,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 3,
-    "siteStats": {
-      "totalSessions": 186,
-      "totalViews": 218,
-      "bounceRate": 0.521505376344086,
-      "avgDuration": 157
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
