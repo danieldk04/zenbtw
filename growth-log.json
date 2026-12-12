@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-12",
+    "actionsCount": 7,
+    "actions": [
+      "✅ Meta verbeterd: /blog/vinted-belasting-2026-hoeveel-mag-je",
+      "✅ Meta verbeterd: /blog/kor-opzeggen-hoe",
+      "✅ Meta verbeterd: /blog/dac7-belastingdienst-rapportage",
+      "📊 2 pagina's met hoge bounce rate gedetecteerd",
+      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd",
+      "🔧 Bounce fix /blog/hoeveel-btw-vinted-verkoper: CTA boven fold toegevoegd",
+      "🔍 Competitor gap fix /blog/ioss-aangifte: h2 sections toegevoegd"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 4,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 3,
+    "bounceFixes": 2,
+    "competitorFixes": 1,
+    "highBouncePages": 2,
+    "siteStats": {
+      "totalSessions": 288,
+      "totalViews": 313,
+      "bounceRate": 0.6805555555555556,
+      "avgDuration": 68
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-10",
     "actionsCount": 4,
     "actions": [
@@ -2719,37 +2752,6 @@
       "totalViews": 227,
       "bounceRate": 0.48205128205128206,
       "avgDuration": 142
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-11",
-    "actionsCount": 5,
-    "actions": [
-      "✅ Meta verbeterd: /blog/ioss-aangifte",
-      "✅ Meta verbeterd: /blog/oss-btw-aangifte-invullen-voorbeeld",
-      "📊 2 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-tarief-eu-landen-2026: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 0,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 2,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 2,
-    "siteStats": {
-      "totalSessions": 191,
-      "totalViews": 222,
-      "bounceRate": 0.518324607329843,
-      "avgDuration": 139
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
