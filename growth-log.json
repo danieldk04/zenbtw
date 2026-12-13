@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-13",
+    "actionsCount": 3,
+    "actions": [
+      "📊 3 pagina's met hoge bounce rate gedetecteerd",
+      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd",
+      "🔧 Bounce fix /blog/hoeveel-btw-vinted-verkoper: CTA boven fold toegevoegd"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 5,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 0,
+    "bounceFixes": 2,
+    "competitorFixes": 0,
+    "highBouncePages": 3,
+    "siteStats": {
+      "totalSessions": 299,
+      "totalViews": 324,
+      "bounceRate": 0.6889632107023411,
+      "avgDuration": 66
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-12",
     "actionsCount": 3,
     "actions": [
@@ -2722,36 +2751,6 @@
       "totalViews": 236,
       "bounceRate": 0.4975609756097561,
       "avgDuration": 136
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-13",
-    "actionsCount": 4,
-    "actions": [
-      "✅ Meta verbeterd: /blog/btw-tarief-eu-landen-2026",
-      "✅ Meta verbeterd: /blog/oss-registratie-belastingdienst",
-      "📊 1 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-tarief-eu-landen-2026: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 1,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 2,
-    "bounceFixes": 1,
-    "competitorFixes": 0,
-    "highBouncePages": 1,
-    "siteStats": {
-      "totalSessions": 196,
-      "totalViews": 227,
-      "bounceRate": 0.4846938775510204,
-      "avgDuration": 141
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
