@@ -1,6 +1,93 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-15T03:05:52.739776",
+      "status": "success",
+      "queries_found": 12,
+      "top_queries": [
+        {
+          "query": "btw aangifte 3e kwartaal",
+          "score": 500,
+          "type": "rising"
+        },
+        {
+          "query": "btw aangifte q3",
+          "score": 350,
+          "type": "rising"
+        },
+        {
+          "query": "btw aangifte doen",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "kleine ondernemersregeling btw",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "verkopen op vinted",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "kor regeling aanvragen",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "btw aangifte belastingdienst",
+          "score": 97,
+          "type": "top"
+        },
+        {
+          "query": "mijn btw aangifte",
+          "score": 53,
+          "type": "top"
+        },
+        {
+          "query": "kleine ondernemersregeling aanvragen",
+          "score": 36,
+          "type": "top"
+        },
+        {
+          "query": "verkopen via vinted",
+          "score": 22,
+          "type": "top"
+        }
+      ],
+      "skipped_queries": [
+        "btw aangifte 3e kwartaal",
+        "btw aangifte q3",
+        "btw aangifte doen",
+        "kleine ondernemersregeling btw",
+        "kor regeling aanvragen"
+      ],
+      "blog": {
+        "date": "2026-12-15",
+        "query": "verkopen op vinted",
+        "trending_score": 100,
+        "trending_type": "top",
+        "seed_keyword": "vinted verkopen",
+        "title": "Verkopen op Vinted: alles wat je moet weten in 2025",
+        "slug": "verkopen-op-vinted",
+        "meta_description": "Verkopen op Vinted? Zo begin je, wat zijn de kosten, en wanneer krijg je met BTW te maken. Praktische gids voor 2025.",
+        "url": "https://zenbtw.nl/blog/verkopen-op-vinted",
+        "seo": {
+          "score": 80,
+          "title_length": 51,
+          "meta_length": 117,
+          "word_count": 820,
+          "keyword_in_title": true,
+          "keyword_in_meta": true,
+          "h2_count": 8,
+          "notes": [
+            "Meta 117 tekens (ideaal: 120-155)"
+          ]
+        }
+      }
+    },
+    {
       "timestamp": "2026-12-07T20:27:00.492327",
       "status": "success",
       "queries_found": 14,
@@ -1166,15 +1253,32 @@
       "status": "no_queries",
       "queries_found": 0,
       "blog": null
-    },
-    {
-      "timestamp": "2026-07-06T11:24:42.799974",
-      "status": "no_queries",
-      "queries_found": 0,
-      "blog": null
     }
   ],
   "blogs": [
+    {
+      "date": "2026-12-15",
+      "query": "verkopen op vinted",
+      "trending_score": 100,
+      "trending_type": "top",
+      "seed_keyword": "vinted verkopen",
+      "title": "Verkopen op Vinted: alles wat je moet weten in 2025",
+      "slug": "verkopen-op-vinted",
+      "meta_description": "Verkopen op Vinted? Zo begin je, wat zijn de kosten, en wanneer krijg je met BTW te maken. Praktische gids voor 2025.",
+      "url": "https://zenbtw.nl/blog/verkopen-op-vinted",
+      "seo": {
+        "score": 80,
+        "title_length": 51,
+        "meta_length": 117,
+        "word_count": 820,
+        "keyword_in_title": true,
+        "keyword_in_meta": true,
+        "h2_count": 8,
+        "notes": [
+          "Meta 117 tekens (ideaal: 120-155)"
+        ]
+      }
+    },
     {
       "date": "2026-12-07",
       "query": "btw kleine ondernemersregeling",
