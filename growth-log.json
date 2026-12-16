@@ -1,6 +1,35 @@
 [
   {
     "date": "2026-12-16",
+    "actionsCount": 3,
+    "actions": [
+      "📊 3 pagina's met hoge bounce rate gedetecteerd",
+      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd",
+      "🔧 Bounce fix /blog/hoeveel-btw-vinted-verkoper: CTA boven fold toegevoegd"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 5,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 0,
+    "bounceFixes": 2,
+    "competitorFixes": 0,
+    "highBouncePages": 3,
+    "siteStats": {
+      "totalSessions": 301,
+      "totalViews": 318,
+      "bounceRate": 0.707641196013289,
+      "avgDuration": 65
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
+    "date": "2026-12-16",
     "actionsCount": 5,
     "actions": [
       "✅ Meta verbeterd: /blog/dropshipping-btw-verplichting-2026-nederland",
@@ -2724,36 +2753,6 @@
       "totalViews": 243,
       "bounceRate": 0.5072463768115942,
       "avgDuration": 144
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-16",
-    "actionsCount": 4,
-    "actions": [
-      "✅ Meta verbeterd: /blog/btw-export-buiten-eu",
-      "📊 2 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/btw-tarief-eu-landen-2026: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 2,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 1,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 2,
-    "siteStats": {
-      "totalSessions": 208,
-      "totalViews": 243,
-      "bounceRate": 0.5,
-      "avgDuration": 140
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
