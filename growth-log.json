@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-12-18",
+    "actionsCount": 5,
+    "actions": [
+      "✅ Meta verbeterd: /blog/ioss-aangifte",
+      "✅ Meta verbeterd: /blog/oss-registratie-btw-buitenland",
+      "📊 2 pagina's met hoge bounce rate gedetecteerd",
+      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd",
+      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 4,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 2,
+    "bounceFixes": 2,
+    "competitorFixes": 0,
+    "highBouncePages": 2,
+    "siteStats": {
+      "totalSessions": 309,
+      "totalViews": 331,
+      "bounceRate": 0.7055016181229773,
+      "avgDuration": 65
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-17",
     "actionsCount": 6,
     "actions": [
@@ -2724,36 +2755,6 @@
       "totalViews": 245,
       "bounceRate": 0.49523809523809526,
       "avgDuration": 147
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-18",
-    "actionsCount": 4,
-    "actions": [
-      "✅ Meta verbeterd: /blog/vinted-belasting-2026-hoeveel-mag-je",
-      "📊 2 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/btw-tarief-eu-landen-2026: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 1,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 1,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 2,
-    "siteStats": {
-      "totalSessions": 207,
-      "totalViews": 245,
-      "bounceRate": 0.4927536231884058,
-      "avgDuration": 144
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
