@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-20",
+    "actionsCount": 4,
+    "actions": [
+      "✅ Meta verbeterd: /blog/btw-tarief-eu-landen-2026",
+      "✅ Meta verbeterd: /blog/oss-registratie-belastingdienst",
+      "📊 1 pagina's met hoge bounce rate gedetecteerd",
+      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 4,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 2,
+    "bounceFixes": 1,
+    "competitorFixes": 0,
+    "highBouncePages": 1,
+    "siteStats": {
+      "totalSessions": 305,
+      "totalViews": 325,
+      "bounceRate": 0.7245901639344262,
+      "avgDuration": 55
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-19",
     "actionsCount": 6,
     "actions": [
@@ -2727,36 +2757,6 @@
       "totalViews": 254,
       "bounceRate": 0.5,
       "avgDuration": 148
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-20",
-    "actionsCount": 4,
-    "actions": [
-      "✅ Meta verbeterd: /blog/etsy-verkoper-belastingaangifte",
-      "📊 3 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 2,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 1,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 3,
-    "siteStats": {
-      "totalSessions": 212,
-      "totalViews": 249,
-      "bounceRate": 0.49528301886792453,
-      "avgDuration": 147
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
