@@ -1,6 +1,91 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-21T16:31:36.398848",
+      "status": "success",
+      "queries_found": 12,
+      "top_queries": [
+        {
+          "query": "wat is voorbelasting bij btw aangifte",
+          "score": 13550,
+          "type": "rising"
+        },
+        {
+          "query": "btw aangifte q3",
+          "score": 120,
+          "type": "rising"
+        },
+        {
+          "query": "btw aangifte doen",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "kleine ondernemersregeling btw",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "verkopen op vinted",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "kor regeling aanvragen",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "btw aangifte belastingdienst",
+          "score": 95,
+          "type": "top"
+        },
+        {
+          "query": "btw aangifte zakelijk",
+          "score": 87,
+          "type": "top"
+        },
+        {
+          "query": "belastingdienst kor regeling",
+          "score": 42,
+          "type": "top"
+        },
+        {
+          "query": "kleine ondernemersregeling aanvragen",
+          "score": 24,
+          "type": "top"
+        }
+      ],
+      "skipped_queries": [
+        "wat is voorbelasting bij btw aangifte",
+        "btw aangifte q3",
+        "btw aangifte doen",
+        "kleine ondernemersregeling btw",
+        "verkopen op vinted"
+      ],
+      "blog": {
+        "date": "2026-12-21",
+        "query": "btw aangifte belastingdienst",
+        "trending_score": 95,
+        "trending_type": "top",
+        "seed_keyword": "btw aangifte",
+        "title": "BTW-aangifte bij de Belastingdienst: zo doe je dat (2025)",
+        "slug": "btw-aangifte-belastingdienst",
+        "meta_description": "BTW-aangifte doen bij de Belastingdienst? Zo werkt het stap voor stap — met deadlines, voorbeelden en tips voor marketplace verkopers op Vinted en Etsy.",
+        "url": "https://zenbtw.nl/blog/btw-aangifte-belastingdienst",
+        "seo": {
+          "score": 100,
+          "title_length": 57,
+          "meta_length": 152,
+          "word_count": 869,
+          "keyword_in_title": true,
+          "keyword_in_meta": true,
+          "h2_count": 11,
+          "notes": []
+        }
+      }
+    },
+    {
       "timestamp": "2026-12-15T03:05:52.739776",
       "status": "success",
       "queries_found": 12,
@@ -1247,15 +1332,30 @@
       "status": "no_queries",
       "queries_found": 0,
       "blog": null
-    },
-    {
-      "timestamp": "2026-06-29T11:55:48.242020",
-      "status": "no_queries",
-      "queries_found": 0,
-      "blog": null
     }
   ],
   "blogs": [
+    {
+      "date": "2026-12-21",
+      "query": "btw aangifte belastingdienst",
+      "trending_score": 95,
+      "trending_type": "top",
+      "seed_keyword": "btw aangifte",
+      "title": "BTW-aangifte bij de Belastingdienst: zo doe je dat (2025)",
+      "slug": "btw-aangifte-belastingdienst",
+      "meta_description": "BTW-aangifte doen bij de Belastingdienst? Zo werkt het stap voor stap — met deadlines, voorbeelden en tips voor marketplace verkopers op Vinted en Etsy.",
+      "url": "https://zenbtw.nl/blog/btw-aangifte-belastingdienst",
+      "seo": {
+        "score": 100,
+        "title_length": 57,
+        "meta_length": 152,
+        "word_count": 869,
+        "keyword_in_title": true,
+        "keyword_in_meta": true,
+        "h2_count": 11,
+        "notes": []
+      }
+    },
     {
       "date": "2026-12-15",
       "query": "verkopen op vinted",
