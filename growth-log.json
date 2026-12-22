@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-22",
+    "actionsCount": 2,
+    "actions": [
+      "📊 1 pagina's met hoge bounce rate gedetecteerd",
+      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 3,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 0,
+    "bounceFixes": 1,
+    "competitorFixes": 0,
+    "highBouncePages": 1,
+    "siteStats": {
+      "totalSessions": 313,
+      "totalViews": 335,
+      "bounceRate": 0.7380191693290735,
+      "avgDuration": 56
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-21",
     "actionsCount": 3,
     "actions": [
@@ -2724,37 +2752,6 @@
       "totalViews": 247,
       "bounceRate": 0.4830917874396135,
       "avgDuration": 153
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-22",
-    "actionsCount": 5,
-    "actions": [
-      "✅ Meta verbeterd: /blog/vinted-ondernemer-btw-registratie",
-      "✅ Meta verbeterd: /blog/btw-bij-export-naar-uk",
-      "📊 3 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/factuur-sturen-kor-ondernemer: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 2,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 2,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 3,
-    "siteStats": {
-      "totalSessions": 206,
-      "totalViews": 246,
-      "bounceRate": 0.47572815533980584,
-      "avgDuration": 152
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
