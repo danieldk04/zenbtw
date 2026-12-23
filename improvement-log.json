@@ -185,9 +185,9 @@
     "count": 12
   },
   "kor-aanmelden-belastingdienst-2026-hoe": {
-    "lastImproved": "2026-12-09",
+    "lastImproved": "2026-12-23",
     "type": "meta",
-    "count": 4
+    "count": 5
   },
   "oss-registratie-stappenplan-nederland": {
     "lastImproved": "2026-07-15",
@@ -295,8 +295,8 @@
     "count": 1
   },
   "btw-aangifte-q3-2026-deadline": {
-    "lastImproved": "2026-12-09",
+    "lastImproved": "2026-12-23",
     "type": "meta",
-    "count": 1
+    "count": 2
   }
 }
