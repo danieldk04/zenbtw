@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-25",
+    "actionsCount": 2,
+    "actions": [
+      "📊 1 pagina's met hoge bounce rate gedetecteerd",
+      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 2,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 0,
+    "bounceFixes": 1,
+    "competitorFixes": 0,
+    "highBouncePages": 1,
+    "siteStats": {
+      "totalSessions": 299,
+      "totalViews": 311,
+      "bounceRate": 0.7692307692307693,
+      "avgDuration": 44
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-24",
     "actionsCount": 5,
     "actions": [
@@ -2718,37 +2746,6 @@
       "totalViews": 237,
       "bounceRate": 0.4896907216494845,
       "avgDuration": 148
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-25",
-    "actionsCount": 5,
-    "actions": [
-      "✅ Meta verbeterd: /blog/ioss-aangifte",
-      "✅ Meta verbeterd: /blog/oss-btw-aangifte-invullen-voorbeeld",
-      "📊 4 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/factuur-sturen-kor-ondernemer: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 2,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 2,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 4,
-    "siteStats": {
-      "totalSessions": 198,
-      "totalViews": 237,
-      "bounceRate": 0.4898989898989899,
-      "avgDuration": 152
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
