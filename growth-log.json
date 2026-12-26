@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-26",
+    "actionsCount": 3,
+    "actions": [
+      "✅ Meta verbeterd: /blog/vinted-belasting-2026-hoeveel-mag-je",
+      "✅ Meta verbeterd: /blog/kor-opzeggen-hoe",
+      "✅ Meta verbeterd: /blog/dac7-belastingdienst-rapportage"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 2,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 3,
+    "bounceFixes": 0,
+    "competitorFixes": 0,
+    "highBouncePages": 0,
+    "siteStats": {
+      "totalSessions": 291,
+      "totalViews": 305,
+      "bounceRate": 0.7663230240549829,
+      "avgDuration": 45
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-25",
     "actionsCount": 2,
     "actions": [
@@ -2717,35 +2746,6 @@
       "totalViews": 234,
       "bounceRate": 0.4816753926701571,
       "avgDuration": 141
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-26",
-    "actionsCount": 3,
-    "actions": [
-      "📊 4 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/factuur-sturen-kor-ondernemer: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 2,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 0,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 4,
-    "siteStats": {
-      "totalSessions": 194,
-      "totalViews": 237,
-      "bounceRate": 0.4896907216494845,
-      "avgDuration": 148
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
