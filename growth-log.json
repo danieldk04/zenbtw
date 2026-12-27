@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-27",
+    "actionsCount": 1,
+    "actions": [
+      "✅ Meta verbeterd: /blog/kor-en-inkomstenbelasting"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 2,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 1,
+    "bounceFixes": 0,
+    "competitorFixes": 0,
+    "highBouncePages": 0,
+    "siteStats": {
+      "totalSessions": 289,
+      "totalViews": 303,
+      "bounceRate": 0.7716262975778547,
+      "avgDuration": 45
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-26",
     "actionsCount": 3,
     "actions": [
@@ -2713,39 +2740,6 @@
       "totalViews": 247,
       "bounceRate": 0.5074626865671642,
       "avgDuration": 130
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-27",
-    "actionsCount": 7,
-    "actions": [
-      "✅ Meta verbeterd: /blog/btw-tarief-eu-landen-2026",
-      "✅ Meta verbeterd: /blog/oss-registratie-belastingdienst",
-      "📊 2 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/factuur-sturen-kor-ondernemer: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd",
-      "🔍 Competitor gap fix /blog/btw-tarief-eu-landen-2026: h2 sections toegevoegd",
-      "🔍 Competitor gap fix /blog/btw-tarief-eu-landen-2026: h2 sections toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 2,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 2,
-    "bounceFixes": 2,
-    "competitorFixes": 2,
-    "highBouncePages": 2,
-    "siteStats": {
-      "totalSessions": 191,
-      "totalViews": 234,
-      "bounceRate": 0.4816753926701571,
-      "avgDuration": 141
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
