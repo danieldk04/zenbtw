@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-28",
+    "actionsCount": 1,
+    "actions": [
+      "✅ Meta verbeterd: /blog/btw-aangifte-deadline-per-kwartaal-maand"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 2,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 1,
+    "bounceFixes": 0,
+    "competitorFixes": 0,
+    "highBouncePages": 0,
+    "siteStats": {
+      "totalSessions": 302,
+      "totalViews": 316,
+      "bounceRate": 0.7748344370860927,
+      "avgDuration": 45
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-27",
     "actionsCount": 1,
     "actions": [
@@ -2708,38 +2735,6 @@
       "totalViews": 251,
       "bounceRate": 0.5073170731707317,
       "avgDuration": 128
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-28",
-    "actionsCount": 6,
-    "actions": [
-      "✅ Meta verbeterd: /blog/vinted-belasting-2026",
-      "✅ Meta verbeterd: /blog/kor-en-inkomstenbelasting",
-      "📊 2 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/factuur-sturen-kor-ondernemer: CTA boven fold toegevoegd",
-      "🔍 Competitor gap fix /blog/ioss-aangifte: h2 sections toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 3,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 2,
-    "bounceFixes": 2,
-    "competitorFixes": 1,
-    "highBouncePages": 2,
-    "siteStats": {
-      "totalSessions": 201,
-      "totalViews": 247,
-      "bounceRate": 0.5074626865671642,
-      "avgDuration": 130
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
