@@ -1,6 +1,93 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-28T17:27:11.675982",
+      "status": "success",
+      "queries_found": 12,
+      "top_queries": [
+        {
+          "query": "wat is voorbelasting bij btw aangifte",
+          "score": 1900,
+          "type": "rising"
+        },
+        {
+          "query": "btw aangifte q3",
+          "score": 200,
+          "type": "rising"
+        },
+        {
+          "query": "btw aangifte doen",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "kleine ondernemersregeling btw",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "verkopen op vinted",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "kor regeling aanvragen",
+          "score": 100,
+          "type": "top"
+        },
+        {
+          "query": "btw aangifte belastingdienst",
+          "score": 94,
+          "type": "top"
+        },
+        {
+          "query": "btw aangifte zakelijk",
+          "score": 87,
+          "type": "top"
+        },
+        {
+          "query": "belastingdienst kor regeling",
+          "score": 56,
+          "type": "top"
+        },
+        {
+          "query": "kleine ondernemersregeling aanvragen",
+          "score": 36,
+          "type": "top"
+        }
+      ],
+      "skipped_queries": [
+        "wat is voorbelasting bij btw aangifte",
+        "btw aangifte q3",
+        "btw aangifte doen",
+        "kleine ondernemersregeling btw",
+        "verkopen op vinted"
+      ],
+      "blog": {
+        "date": "2026-12-28",
+        "query": "btw aangifte zakelijk",
+        "trending_score": 87,
+        "trending_type": "top",
+        "seed_keyword": "btw aangifte",
+        "title": "BTW aangifte zakelijk: zo doe je dat als online verkoper",
+        "slug": "btw-aangifte-zakelijk",
+        "meta_description": "BTW aangifte zakelijk doen? Lees hoe je als marketplace verkoper (Vinted, Etsy, Shopify) je BTW-aangifte indient, wat erin hoort en wanneer je vrijstelling hebt.",
+        "url": "https://zenbtw.nl/blog/btw-aangifte-zakelijk",
+        "seo": {
+          "score": 80,
+          "title_length": 56,
+          "meta_length": 161,
+          "word_count": 851,
+          "keyword_in_title": true,
+          "keyword_in_meta": true,
+          "h2_count": 7,
+          "notes": [
+            "Meta 161 tekens (ideaal: 120-155)"
+          ]
+        }
+      }
+    },
+    {
       "timestamp": "2026-12-21T16:31:36.398848",
       "status": "success",
       "queries_found": 12,
@@ -1326,15 +1413,32 @@
       "status": "no_queries",
       "queries_found": 0,
       "blog": null
-    },
-    {
-      "timestamp": "2026-06-22T12:46:01.055101",
-      "status": "no_queries",
-      "queries_found": 0,
-      "blog": null
     }
   ],
   "blogs": [
+    {
+      "date": "2026-12-28",
+      "query": "btw aangifte zakelijk",
+      "trending_score": 87,
+      "trending_type": "top",
+      "seed_keyword": "btw aangifte",
+      "title": "BTW aangifte zakelijk: zo doe je dat als online verkoper",
+      "slug": "btw-aangifte-zakelijk",
+      "meta_description": "BTW aangifte zakelijk doen? Lees hoe je als marketplace verkoper (Vinted, Etsy, Shopify) je BTW-aangifte indient, wat erin hoort en wanneer je vrijstelling hebt.",
+      "url": "https://zenbtw.nl/blog/btw-aangifte-zakelijk",
+      "seo": {
+        "score": 80,
+        "title_length": 56,
+        "meta_length": 161,
+        "word_count": 851,
+        "keyword_in_title": true,
+        "keyword_in_meta": true,
+        "h2_count": 7,
+        "notes": [
+          "Meta 161 tekens (ideaal: 120-155)"
+        ]
+      }
+    },
     {
       "date": "2026-12-21",
       "query": "btw aangifte belastingdienst",
