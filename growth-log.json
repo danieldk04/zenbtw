@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-29",
+    "actionsCount": 2,
+    "actions": [
+      "✅ Meta verbeterd: /blog/hoe-werkt-margeregeling-praktisch-voorbeeld",
+      "✅ Meta verbeterd: /blog/amazon-verkoper-btw-nederland"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 1,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 2,
+    "bounceFixes": 0,
+    "competitorFixes": 0,
+    "highBouncePages": 0,
+    "siteStats": {
+      "totalSessions": 301,
+      "totalViews": 316,
+      "bounceRate": 0.7774086378737541,
+      "avgDuration": 43
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-28",
     "actionsCount": 1,
     "actions": [
@@ -2706,35 +2734,6 @@
       "totalViews": 248,
       "bounceRate": 0.5148514851485149,
       "avgDuration": 130
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-09-29",
-    "actionsCount": 3,
-    "actions": [
-      "📊 2 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/oss-registratie-belastingdienst: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 4,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 0,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 2,
-    "siteStats": {
-      "totalSessions": 205,
-      "totalViews": 251,
-      "bounceRate": 0.5073170731707317,
-      "avgDuration": 128
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
