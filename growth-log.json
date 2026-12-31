@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-31",
+    "actionsCount": 3,
+    "actions": [
+      "✅ Meta verbeterd: /blog/factuur-sturen-kor-ondernemer",
+      "✅ Meta verbeterd: /blog/etsy-inkomsten-opgeven-belastingdienst",
+      "✅ Meta verbeterd: /blog/hoeveel-btw-vinted-verkoper"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 1,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 3,
+    "bounceFixes": 0,
+    "competitorFixes": 0,
+    "highBouncePages": 0,
+    "siteStats": {
+      "totalSessions": 320,
+      "totalViews": 336,
+      "bounceRate": 0.796875,
+      "avgDuration": 47
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-30",
     "actionsCount": 3,
     "actions": [
@@ -2703,36 +2732,6 @@
       "totalViews": 242,
       "bounceRate": 0.5270935960591133,
       "avgDuration": 139
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-10-01",
-    "actionsCount": 4,
-    "actions": [
-      "✅ Meta verbeterd: /blog/btw-op-kleding",
-      "📊 3 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/factuur-sturen-kor-ondernemer: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 3,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 1,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 3,
-    "siteStats": {
-      "totalSessions": 200,
-      "totalViews": 242,
-      "bounceRate": 0.515,
-      "avgDuration": 143
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
