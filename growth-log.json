@@ -1,5 +1,34 @@
 [
   {
+    "date": "2027-01-01",
+    "actionsCount": 3,
+    "actions": [
+      "✅ Meta verbeterd: /blog/oss-registratie-btw-buitenland",
+      "✅ Meta verbeterd: /blog/ioss-aangifte",
+      "✅ Meta verbeterd: /blog/btw-bij-export-naar-uk"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 1,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 3,
+    "bounceFixes": 0,
+    "competitorFixes": 0,
+    "highBouncePages": 0,
+    "siteStats": {
+      "totalSessions": 324,
+      "totalViews": 341,
+      "bounceRate": 0.7932098765432098,
+      "avgDuration": 50
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2026-12-31",
     "actionsCount": 3,
     "actions": [
@@ -2701,37 +2730,6 @@
       "totalViews": 238,
       "bounceRate": 0.5343137254901961,
       "avgDuration": 136
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-10-02",
-    "actionsCount": 5,
-    "actions": [
-      "✅ Meta verbeterd: /blog/vinted-belasting-2026-hoeveel-mag-je",
-      "📊 3 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/factuur-sturen-kor-ondernemer: CTA boven fold toegevoegd",
-      "🔍 Competitor gap fix /blog/dropshipping-btw-verplichting-2026-nederland: h2 sections toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 4,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 1,
-    "bounceFixes": 2,
-    "competitorFixes": 1,
-    "highBouncePages": 3,
-    "siteStats": {
-      "totalSessions": 203,
-      "totalViews": 242,
-      "bounceRate": 0.5270935960591133,
-      "avgDuration": 139
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
