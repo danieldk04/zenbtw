@@ -1,5 +1,33 @@
 [
   {
+    "date": "2027-01-02",
+    "actionsCount": 2,
+    "actions": [
+      "✅ Meta verbeterd: /blog/etsy-verkoper-belastingaangifte",
+      "✅ Meta verbeterd: /blog/inkomstenbelasting-marketplace-verkoper"
+    ],
+    "queueAfter": 8,
+    "gscAvailable": true,
+    "gscOpportunities": 1,
+    "serperAvailable": true,
+    "gscSnapshot": {
+      "queriesCount": 100,
+      "pagesCount": 50
+    },
+    "metaImprovementsCount": 2,
+    "bounceFixes": 0,
+    "competitorFixes": 0,
+    "highBouncePages": 0,
+    "siteStats": {
+      "totalSessions": 336,
+      "totalViews": 354,
+      "bounceRate": 0.7886904761904762,
+      "avgDuration": 50
+    },
+    "trendsImproved": 0,
+    "trendsDeclining": 0
+  },
+  {
     "date": "2027-01-01",
     "actionsCount": 3,
     "actions": [
@@ -2699,37 +2727,6 @@
       "totalViews": 236,
       "bounceRate": 0.5472636815920398,
       "avgDuration": 134
-    },
-    "trendsImproved": 0,
-    "trendsDeclining": 0
-  },
-  {
-    "date": "2026-10-03",
-    "actionsCount": 5,
-    "actions": [
-      "✅ Meta verbeterd: /blog/kor-opzeggen-hoe",
-      "✅ Meta verbeterd: /blog/dac7-belastingdienst-rapportage",
-      "📊 3 pagina's met hoge bounce rate gedetecteerd",
-      "🔧 Bounce fix /blog/btw-op-kleding: CTA boven fold toegevoegd",
-      "🔧 Bounce fix /blog/factuur-sturen-kor-ondernemer: CTA boven fold toegevoegd"
-    ],
-    "queueAfter": 8,
-    "gscAvailable": true,
-    "gscOpportunities": 2,
-    "serperAvailable": true,
-    "gscSnapshot": {
-      "queriesCount": 100,
-      "pagesCount": 50
-    },
-    "metaImprovementsCount": 2,
-    "bounceFixes": 2,
-    "competitorFixes": 0,
-    "highBouncePages": 3,
-    "siteStats": {
-      "totalSessions": 204,
-      "totalViews": 238,
-      "bounceRate": 0.5343137254901961,
-      "avgDuration": 136
     },
     "trendsImproved": 0,
     "trendsDeclining": 0
